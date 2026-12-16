@@ -1,0 +1,6 @@
+1. Cloud Computing: 
+	Cloud computing means using online servers over the internet to store data and run applications instead of relying only on a local computer.
+2. Cyber Security:
+	Cyber security is the practice of protecting computers, networks, and personal data from unauthorized access, theft, or digital attacks.
+3. Encryption: 
+	Encryption converts readable data into a secret code so that only authorized people with the correct key can read it.
